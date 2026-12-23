@@ -4,7 +4,7 @@ One ISO per computer type. Write it to a USB drive of 8 GB or more with [balenaE
 
 | File | For |
 |---|---|
-| `AestralOS-1.0-amd64.iso` | Normal 64-bit Intel and AMD PCs (1.1 is on its way) |
+| `AestralOS-1.1-amd64.iso` | Normal 64-bit Intel and AMD PCs |
 | `AestralOS-1.1-intel86.iso` | Old 32-bit Intel PCs (Pentium 4 or newer) |
 | `AestralOS-1.1-surface-arm64.iso` | Surface Laptop 7 with Snapdragon |
 
@@ -34,8 +34,6 @@ If the screen stays dark, start again and pick the troubleshooting entry with a 
 
 ## Choose your desktop
 
-New in version 1.1.
-
 The installer asks which desktop you want. XFCE is on the USB drive. The others are downloaded while installing, so connect to the internet first. If a download fails, you get XFCE and can try again later.
 
 | | amd64 | intel86 | Surface |
@@ -46,8 +44,6 @@ The installer asks which desktop you want. XFCE is on the USB drive. The others 
 The Surface version runs from the USB drive and has no installer. Open **Desktop and gaming** on its desktop instead. The same app is in the start menu after installing on a PC.
 
 ## Gaming setup
-
-New in version 1.1.
 
 Optional, on its own page in the installer or later in **Desktop and gaming**.
 
